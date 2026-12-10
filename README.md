@@ -7,6 +7,8 @@
 
 **[화면·기능 정리 보기 ↗](https://claude.ai/artifact/NbnCLejiVJaLUky3dRoH78)**
 
+**[화면 예시 보기 ↗](https://soft-morning-783a.suxxn-work.workers.dev)**
+
 | 항목 | 내용 |
 | --- | --- |
 | 형태 | React Native · Expo 기반 모바일 서비스 |
